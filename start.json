@@ -1,0 +1,23 @@
+{
+  "name": "Meus Apps",
+  "version": "1.0.0",
+  "parameter": "menu:request:interaction:init",
+  "headline": "Escolha o Aplicativo",
+  "menu": [
+    {
+      "icon": "tv",
+      "label": "ZPlay",
+      "data": "start:http://zplay.top"
+    },
+    {
+      "icon": "play-arrow",
+      "label": "Unitv Go",
+      "data": "start:http://utvgo.live"
+    }
+  ]
+} 
+
+  
+    
+  
+
